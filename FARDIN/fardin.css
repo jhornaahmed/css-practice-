@@ -1,0 +1,114 @@
+h3{
+    color: brown;
+    background-color: coral;
+}
+.c1{
+    color: blue;
+    background-color: cyan;
+}
+#id1{
+    color: pink;
+    background-color:deeppink ;
+}
+/* *{ */
+    /* background-color: darkorchid; */
+
+.c2{
+    background-color: darkorange;
+color: grey;
+font-size: 50px;
+}
+.flower{
+    width: 100%;
+    height: 100vh;
+    background-image:url(asset/p1.jpg) ;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-top: 280px;
+}
+.flower{
+    text-align: center;
+    color:blue;
+}
+.flower p{
+font-size:30px ;
+}
+
+.flower h1{
+    font-size:40px ;
+}
+
+.boxmodel{
+    width: 400px;
+    height: 40vh;
+    border: 10px dotted red;
+    margin: 30px;
+    padding:30px ;
+    outline: thick solid pink;
+}
+.c4{
+    width:250px ;
+    height:250px ;
+    border: 4px solid green;
+    border-radius:240px  240px ;
+}
+.text{
+    width:300px ;
+    height:300px ;
+    background-color: cornflowerblue;
+    border:4px solid palevioletred ;
+    border-radius:14px ;
+    text-align: justify;
+    text-decoration:underline ;
+    text-decoration: solid;
+    text-decoration-color: blueviolet;
+    text-decoration-thickness:2px ;
+}
+.text h1{
+    text-align: center;
+}
+.font{
+    width: 400px;
+    height: 400px;
+    background-color:aqua ;
+    border: 2px solid red;
+    margin: 30px;
+    font-family: Arial, Helvetica, sans-seriffont;
+    font-weight: bold;
+    font-size: 40px;
+    font: normal 30px;
+    font-family:"Sofia", sans-serif; 
+    font-family: "Audiowide", sans-serif;
+}
+.font h4{
+    font-family: "Edu AU VIC WA NT Guides", cursive;
+}
+.c6{
+    font-family:"Sofia", sans-serif; 
+}
+a{
+    text-decoration: none;
+    background-color: blueviolet;
+    color: bisque;
+    font-size: 20px;
+    padding: 12px 30px;
+    margin-top: 20px;
+    display: inline-block;
+    border-radius: 8px;
+}
+a:hover{
+    background-color: rgb(230, 100, 13);
+}
+ul {
+    list-style-image: url('asset/lovely.jpg');
+    list-style-type:circle;
+    background-color: pink;
+    list-style-position: inside;
+}
+ul li{
+    background-color: palevioletred;
+    padding: 4px;
+    margin: 6px;
+}
+
